@@ -31,3 +31,10 @@
 @media(max-width:760px){.people-grid{grid-template-columns:1fr}.directory-search-row{flex-direction:column;align-items:stretch;gap:12px}.directory-count{padding-bottom:0}.directory-filters{gap:7px 23px}.directory-filters button{font-size:14px}.directory-person-body{padding:24px}.directory-person-body h3{font-size:29px}.directory-empty{padding:25px}}
 
 .directory-portrait-placeholder{min-height:100%;aspect-ratio:4/3;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#e8ecfa;color:#253a9b}.directory-portrait-placeholder>span{font-size:clamp(3rem,7vw,5rem);font-weight:700;letter-spacing:-.04em}.directory-portrait-placeholder>p{position:static;background:transparent;color:#526080}
+
+.people-hero-copy p { text-wrap: pretty; }
+.people-hero-copy a { min-height: 44px; }
+@media (max-width: 480px) {
+  .people-hero-copy h1 { line-height: 1.18; }
+  .people-hero-copy .editorial-index { letter-spacing: .04em; }
+}
